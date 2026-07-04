@@ -1,0 +1,10 @@
+import java.util.*;
+class Main 
+{
+    public static void main (String args[])
+    {
+        String str ="hello World";
+       String  str1=str.replaceAll("\\s","");
+        System.out.print(str1);
+    }
+}

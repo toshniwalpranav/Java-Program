@@ -1,0 +1,18 @@
+import java.util.*;
+class Main 
+{
+   public static void main(String args[])
+   {
+       HashSet<Character> set = new HashSet<>();
+       String str ="abs#%ui*";
+       String str1 ="qwertyuiopasdfghjklzxcvbnm";
+       for(char c : str.toCharArray())
+       {
+           if(str1.indexOf(c)>=0)
+           {
+               set.add(c);
+           }
+       }
+       System.out.print(set);
+   }
+}

@@ -1,0 +1,19 @@
+
+import java.util.Arrays;
+
+public class Main {
+    public static void main(String[] args) {
+        String str="test Automation center";
+        String vowels="aeiou AEIOU";
+        String output="";
+        
+        for(char c :str.toCharArray())
+        {
+            if(vowels.indexOf(c)==-1)
+            {
+                output = output +c;
+            }
+        }
+        System.out.print(output);
+    }
+}

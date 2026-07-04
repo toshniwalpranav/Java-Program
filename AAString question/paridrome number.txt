@@ -1,0 +1,27 @@
+import java.util.*;
+class Main 
+{
+    public static void main(String args[])
+    {
+        int num =4789;
+        int num1=num;
+        int rev=0;
+        while(num!=0)
+        {
+            rev =rev*10 + num%10;
+              
+           num=num/10;
+       
+        }
+        System.out.print(rev);
+        
+        if(num1==rev)
+        {
+            System.out.print("palindrome");
+        }else
+        {
+            System.out.print("not palindrome");
+        }
+        
+    }
+}

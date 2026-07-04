@@ -1,0 +1,38 @@
+import java.util.*;
+class Main 
+{
+    public static void main(String args[])
+    {
+        HashSet<Character> set= new HashSet<>();
+       String str =" My Name Is Pranav";
+       String Upper ="QWERTYUIOPASDFGHJKLZXCVBNM";
+       for(char c : str.toCharArray())
+       {
+           if(Upper.indexOf(c)>=0)
+           {
+               set.add(c);
+           }
+       }
+       System.out.print(set);
+    }
+}
+
+
+
+import java.util.*;
+class Main 
+{
+    public static void main(String args[])
+    {
+       String str =" My Name Is Pranav";
+       int count =0;
+       for(char c: str.toCharArray())
+       {
+           if(Character.isUpperCase(c))
+           {
+               count++;
+           }
+       }
+       System.out.print(count);
+    }
+}

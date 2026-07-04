@@ -1,0 +1,18 @@
+
+class Main {
+    public static void main(String[] args) {
+        String str = "pranav";
+        String result = "";
+
+            for(char c : str.toCharArray())
+            {
+             if (result.indexOf(c) == -1)
+             {
+                result = result + c; 
+             }
+        }
+
+        
+        System.out.println( result);
+    }
+}

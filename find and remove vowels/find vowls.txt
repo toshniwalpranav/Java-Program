@@ -1,0 +1,23 @@
+import java.util.*;
+class Main 
+{
+    public static void main(String args[])
+    {
+      HashSet<Character> set = new HashSet<>();
+      String str ="my name is pranav";
+      String vowels ="aeiou";
+      for(char c :str.toCharArray())
+      {
+          if(vowels.indexOf(c)>=0)
+          {
+              set.add(c);
+          }
+      }
+      System.out.println(set);
+     
+    
+    
+    
+      
+    }
+}
