@@ -1,0 +1,35 @@
+import java.util.*;
+
+class test 
+{
+    public static void main(String args[])
+    {
+        HashMap<String, Integer> map = new HashMap<>();
+        map.put("pranav", 32);
+        map.put("pranavi", 28);
+        map.put("pranac", 29);
+        
+        System.out.println(map);
+        
+        map.put("pranac", 20);
+        
+        System.out.println(map);
+        
+        if(map.containsKey("pranavi"))
+        {
+            System.out.println("is present");
+        }
+        
+        System.out.println(map.get("pranav"));
+        
+       for(Map.Entry<String, Integer> e : map.entrySet())
+       {
+           System.out.println(e.getKey());
+           System.out.println(e.getValue());
+       }
+       
+       map.remove("pranav");
+       System.out.println(map);
+        
+    }
+}
